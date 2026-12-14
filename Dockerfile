@@ -15,7 +15,7 @@
 # Docker Rules from https://wiki.gematik.de/display/DEV/Docker+Rules
 
 # used java 21 image due to different m2 respository location
-FROM gematik1/osadl-alpine-openjdk21-jre:1.0.12
+FROM gematik1/osadl-alpine-openjdk21-jre:1.1.0
 
 # The STOPSIGNAL instruction sets the system call signal that will be sent to the container to exit
 # SIGTERM = 15 - https://de.wikipedia.org/wiki/Signal_(Unix)

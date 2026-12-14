@@ -49,6 +49,7 @@ doxygen
 /.vscode/
 jenkinsfiles
 postman
+architecture
 README_INTERN.md
 data_internal.yaml
 dc-testsuite.override.yml
