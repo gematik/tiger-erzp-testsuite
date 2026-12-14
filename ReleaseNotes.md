@@ -1,5 +1,11 @@
 # Release Notes tiger-erzp-testsuite
 
+## Release 1.1.6
+- architecture documentation added
+- renovate, dtrack added
+- update to tiger 4.4.5
+- update to gematik1/osadl-alpine-openjdk21-jre 1.0.15
+
 ## Release 1.1.3
 - algorithmVersion in Arzt bundle for t-rezept to 1.0.1 increased 
 - replace maven:3-eclipse-temurin-21-alpine with gematik1/osadl-alpine-openjdk21-jre

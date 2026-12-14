@@ -5,7 +5,7 @@
 
     <groupId>de.gematik</groupId>
     <artifactId>tiger-erzp-testsuite</artifactId>
-    <version>1.1.5</version>
+    <version>1.1.6</version>
 
     <distributionManagement>
         <repository>
@@ -21,15 +21,15 @@
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
-        <version.tiger>4.4.3</version.tiger>
-        <spotless-maven-plugin.version>2.40.0</spotless-maven-plugin.version>
+        <version.tiger>4.5.0</version.tiger>
+        <spotless-maven-plugin.version>2.46.1</spotless-maven-plugin.version>
         <spotless.google-java-format.version>1.18.1</spotless.google-java-format.version>
         <version.junit.platform>1.11.4</version.junit.platform>
-        <version.bouncycastle>1.85</version.bouncycastle>
+        <version.bouncycastle>1.86</version.bouncycastle>
         <dss.version>5.13.1</dss.version>
         <!-- necessary to run with tiger 4.0.7 due to bug in 3.5.3 -->
-        <version.maven-surefire-plugin>3.5.4</version.maven-surefire-plugin>
-        <version.maven-failsafe-plugin>3.5.4</version.maven-failsafe-plugin>
+        <version.maven-surefire-plugin>3.6.1</version.maven-surefire-plugin>
+        <version.maven-failsafe-plugin>3.6.1</version.maven-failsafe-plugin>
     </properties>
 
     <dependencyManagement>
@@ -88,7 +88,7 @@
         <dependency>
             <groupId>org.bitbucket.b_c</groupId>
             <artifactId>jose4j</artifactId>
-            <version>0.9.6</version>
+            <version>0.9.7</version>
             <scope>test</scope>
         </dependency>
         <dependency>
@@ -99,7 +99,7 @@
         <dependency>
             <groupId>org.glassfish.jaxb</groupId>
             <artifactId>jaxb-runtime</artifactId>
-            <version>2.3.8</version>
+            <version>2.3.9</version>
         </dependency>
     </dependencies>
 
@@ -108,7 +108,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-resources-plugin</artifactId>
-                <version>3.2.0</version>
+                <version>3.5.0</version>
                 <executions>
                     <execution>
                         <id>copy-resources</id>
@@ -175,7 +175,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-assembly-plugin</artifactId>
-                <version>3.7.1</version>
+                <version>3.8.0</version>
                 <configuration>
                     <appendAssemblyId>true</appendAssemblyId>
                     <descriptors>
@@ -287,7 +287,7 @@
                     <plugin>
                         <groupId>org.apache.maven.plugins</groupId>
                         <artifactId>maven-assembly-plugin</artifactId>
-                        <version>3.7.1</version>
+                        <version>3.8.0</version>
                         <executions>
                             <execution>
                                 <configuration>
@@ -321,7 +321,7 @@
                     <plugin>
                         <groupId>org.apache.maven.plugins</groupId>
                         <artifactId>maven-assembly-plugin</artifactId>
-                        <version>3.7.1</version>
+                        <version>3.8.0</version>
                         <executions>
                             <execution>
                                 <configuration>
@@ -355,7 +355,7 @@
                     <plugin>
                         <groupId>org.apache.maven.plugins</groupId>
                         <artifactId>maven-assembly-plugin</artifactId>
-                        <version>3.7.1</version>
+                        <version>3.8.0</version>
                         <executions>
                             <execution>
                                 <configuration>
@@ -389,7 +389,7 @@
                     <plugin>
                         <groupId>org.apache.maven.plugins</groupId>
                         <artifactId>maven-assembly-plugin</artifactId>
-                        <version>3.7.1</version>
+                        <version>3.8.0</version>
                         <executions>
                             <execution>
                                 <configuration>
